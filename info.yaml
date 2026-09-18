@@ -5,7 +5,7 @@ project:
   discord:      "joopyyy"
   description:  "Simple counter demo on a RISC-V CPU with 7-segment display output"
   language:     "Verilog"
-  clock_hz:     5000
+  clock_hz:     5
 
   tiles: "1x2"
 
